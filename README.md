@@ -1,17 +1,25 @@
-# Northline Construction
+# Northline Build Co.
 
-A considered digital presence for a fictional independent residential builder on British Columbia's North Shore.
+An independent, fictional residential construction website concept for the North Shore of British Columbia.
 
-## Direction
+## Experience
 
-An editorial architecture journal rather than a conventional contractor template: warm mineral paper, charcoal typography, restrained olive, a high-contrast serif, generous negative space, asymmetrical project sequencing, and documentary residential photography. The art direction is intentionally quiet; material, proportion and photography do the work.
+- Editorial architecture-led visual system using mineral paper, forest green, warm clay and serif display typography.
+- Responsive homepage with project case studies, approach, services, material story and contact narrative.
+- Dedicated project detail routes with explicit illustrative-project disclosures.
+- Accessible semantic navigation, responsive layouts, metadata and reduced-motion support.
+- Every page credits and links back to [HK Labs](https://hakimtech.vercel.app/).
+
+## Concept disclosure
+
+Northline Build Co. and all project descriptions are fictional portfolio material. No client relationship, completed contract, construction outcome, contact channel or contractor credentials are represented as real.
 
 ## Stack
 
-- Next.js App Router / React / TypeScript
-- Custom responsive CSS design system
-- Semantic sections, metadata and Open Graph basics
-- Real photographic imagery from Unsplash (not generated abstract backgrounds)
+- Next.js App Router
+- React and TypeScript
+- Custom responsive CSS
+- Playwright end-to-end checks
 
 ## Run locally
 
@@ -20,16 +28,16 @@ npm install
 npm run dev
 ```
 
-## Concept disclosure
+## Build and validate
 
-Northline Construction and all project descriptions are fictional portfolio material. No client relationship, completed contract, or construction outcome is represented as real.
+```bash
+npm run typecheck
+npm run build
+npm run test:e2e
+```
 
-## Deploy on Netlify
+## Deployment
 
-1. In Netlify, choose **Add new project → Import an existing project** and select this GitHub repository.
-2. Keep the production branch as `main`.
-3. The repository includes `netlify.toml`; use Node.js 22 and the Next.js runtime plugin declared there.
-4. Set `NEXT_PUBLIC_SITE_URL` to the generated primary `.netlify.app` URL in Netlify site environment variables.
-5. Trigger the first production deploy. The sitemap and Open Graph metadata use this URL; they remain unset until the environment variable is configured.
+Production site: https://northline-construction-website.vercel.app/
 
-Every push to `main` should trigger a production deploy after the repository is connected. The repository is prepared for Netlify; this README does not imply that a Netlify site has already been created or deployed.
+Rebuild work is isolated on the branch `rebuild/northline-editorial-v2` until the pull request is merged. Preview deployments are created independently through Vercel.
