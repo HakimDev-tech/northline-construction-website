@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects } from "@/lib/projects";
-import { JsonLd } from "@/app/components/json-ld";
+import { JsonLd } from "../../components/json-ld";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
